@@ -5,7 +5,7 @@ services:
     container_name: chatgpt2api
     restart: unless-stopped
     ports:
-      - "3000:80"
+      - "8082:80"
     env_file:
       - ${CHATGPT2API_ENV_FILE:-../.env}
     volumes:
